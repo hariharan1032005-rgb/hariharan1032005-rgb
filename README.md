@@ -1,18 +1,10 @@
-I understand! You want the final, perfectly formatted code that you can copy, paste, and see exactly how it looks using GitHub's **"Preview"** tab before you save it. 
+👋 Hi, I'm Hariharan!
 
-Here is the ultimate, clean, and highly professional version. It uses a beautiful typing animation, a sleek tech stack, project cards, and dynamic GitHub stats, all perfectly matching your black-and-white portfolio theme.
+🎓 B.Tech AI & Data Science Student
+💻 Aspiring Software Developer
+🌱 Interested in Java, Python, Web Development and AI
+🚀 Building projects and improving my coding skills.
 
-### How to use it:
-1. Go to your `hariharan1032005-rgb/hariharan1032005-rgb` repository.
-2. Click the pencil icon (✏️) on the top right of the `README.md` file.
-3. Delete everything in the box.
-4. **Copy everything inside the black code block below** and paste it into the editor.
-5. Click the **"Preview"** tab at the top right of the editor to see exactly how it will look!
-6. Once you're happy with the preview, click the green **Commit changes...** button.
-
-Here is your final code:
-
-```markdown
 <h1 align="center">Hi there, I'm Hariharan V 👋</h1>
 
 <p align="center">
