@@ -81,29 +81,6 @@ I'm an aspiring Software Engineer and a B.Tech student in AI & Data Science. I l
 
 ---
 
-### 📈 GitHub Universe
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=hariharan1032005-rgb&show_icons=true&theme=dark&hide_border=true&bg_color=000000&title_color=FFFFFF&text_color=AAAAAA&icon_color=FFFFFF" height="160" alt="Stats" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=hariharan1032005-rgb&theme=dark&hide_border=true&background=000000&ring=FFFFFF&fire=FFFFFF&currStreakLabel=FFFFFF" height="160" alt="Streak" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=hariharan1032005-rgb&layout=compact&theme=dark&hide_border=true&bg_color=000000&title_color=FFFFFF&text_color=AAAAAA" height="160" alt="Top Languages" />
-</p>
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=hariharan1032005-rgb&bg_color=000000&color=FFFFFF&line=FFFFFF&point=AAAAAA&area=true&hide_border=true" width="90%" alt="Activity Graph" />
-</p>
 
----
 
-### 🏆 Trophies & 💡 Philosophy
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=hariharan1032005-rgb&theme=algolia&no-frame=true&no-bg=true&margin-w=15&margin-h=15" alt="Trophies" />
-</p>
-<p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark&border=false&bg_color=000000&quote_color=FFFFFF&author_color=AAAAAA" alt="Dev Quote" />
-</p>
 
----
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=hariharan1032005-rgb&label=Profile+Visitors&color=FFFFFF&style=for-the-badge&labelColor=000000" alt="Profile Views" />
-</p>
-```
