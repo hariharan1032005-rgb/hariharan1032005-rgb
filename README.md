@@ -1,9 +1,4 @@
-👋 Hi, I'm Hariharan!
 
-🎓 B.Tech AI & Data Science Student
-💻 Aspiring Software Developer
-🌱 Interested in Java, Python, Web Development and AI
-🚀 Building projects and improving my coding skills.
 
 <h1 align="center">Hi there, I'm Hariharan V 👋</h1>
 
