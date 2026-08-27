@@ -19,7 +19,7 @@ I'm an aspiring Software Engineer and a B.Tech student in AI & Data Science. I l
 
 - 🌱 I’m currently learning **Data Structures & Algorithms and AI agent orchestration.**
 - 💬 Ask me about **Java, Python, SQL, and Web Development.**
-- ⚡ Fun fact: I turn coffee into clean, scalable code ☕→💻
+
 - 📫 Reach me at **harivsb103@gmail.com**
 
 ---
