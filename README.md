@@ -76,27 +76,11 @@ public class Hariharan {
 
 ## 🛸 Featured Missions
 
-<div align="center">
-  <a href="https://github.com/hariharan1032005-rgb/phishguard-ai">
-    <img height="150" src="https://github-readme-stats.vercel.app/api/pin/?username=hariharan1032005-rgb&repo=phishguard-ai&bg_color=0b0f1a&title_color=00E5FF&icon_color=A78BFA&text_color=E5E7EB&border_color=00E5FF&border_radius=14" alt="PhishGuard AI"/>
-  </a>
-  <a href="https://github.com/hariharan1032005-rgb/Ecobazaar">
-    <img height="150" src="https://github-readme-stats.vercel.app/api/pin/?username=hariharan1032005-rgb&repo=Ecobazaar&bg_color=0b0f1a&title_color=34D399&icon_color=34D399&text_color=E5E7EB&border_color=34D399&border_radius=14" alt="EcoBazaar"/>
-  </a>
-</div>
-<div align="center">
-  <a href="https://github.com/hariharan1032005-rgb/foodbridge-ai">
-    <img height="150" src="https://github-readme-stats.vercel.app/api/pin/?username=hariharan1032005-rgb&repo=foodbridge-ai&bg_color=0b0f1a&title_color=A78BFA&icon_color=A78BFA&text_color=E5E7EB&border_color=A78BFA&border_radius=14" alt="FoodBridge AI"/>
-  </a>
-</div>
-
-<br/>
-
-| Project | What it does |
-|---|---|
-| 🛡️ **[PhishGuard AI](https://github.com/hariharan1032005-rgb/phishguard-ai)** | Detects phishing by analyzing URLs and email content in real time to prevent cyber attacks. |
-| 🛒 **[EcoBazaar](https://github.com/hariharan1032005-rgb/Ecobazaar)** | Carbon-footprint-aware shopping assistant in Java that ranks products by manufacturing, packaging and transport data. |
-| 🤝 **[FoodBridge AI](https://github.com/hariharan1032005-rgb/foodbridge-ai)** | Multi-agent platform that matches food donors with NGOs using autonomous AI agents and RESTful APIs. |
+| Project | What it does | Info |
+|---|---|---|
+| 🛡️ **[PhishGuard AI](https://github.com/hariharan1032005-rgb/phishguard-ai)** | Detects phishing by analyzing URLs and email content in real time to prevent cyber attacks. | ![Stars](https://img.shields.io/github/stars/hariharan1032005-rgb/phishguard-ai?style=flat-square&color=00E5FF&labelColor=0b0f1a) ![Language](https://img.shields.io/github/languages/top/hariharan1032005-rgb/phishguard-ai?style=flat-square&labelColor=0b0f1a) |
+| 🛒 **[EcoBazaar](https://github.com/hariharan1032005-rgb/Ecobazaar)** | Carbon-footprint-aware shopping assistant in Java that ranks products by manufacturing, packaging and transport data. | ![Stars](https://img.shields.io/github/stars/hariharan1032005-rgb/Ecobazaar?style=flat-square&color=34D399&labelColor=0b0f1a) ![Language](https://img.shields.io/github/languages/top/hariharan1032005-rgb/Ecobazaar?style=flat-square&labelColor=0b0f1a) |
+| 🤝 **[FoodBridge AI](https://github.com/hariharan1032005-rgb/foodbridge-ai)** | Multi-agent platform that matches food donors with NGOs using autonomous AI agents and RESTful APIs. | ![Stars](https://img.shields.io/github/stars/hariharan1032005-rgb/foodbridge-ai?style=flat-square&color=A78BFA&labelColor=0b0f1a) ![Language](https://img.shields.io/github/languages/top/hariharan1032005-rgb/foodbridge-ai?style=flat-square&labelColor=0b0f1a) |
 
 <br/>
 
@@ -105,20 +89,20 @@ public class Hariharan {
 ## 📡 Telemetry (GitHub Stats)
 
 <div align="center">
-  <img height="190" src="https://github-readme-stats.vercel.app/api?username=hariharan1032005-rgb&show_icons=true&bg_color=0b0f1a&title_color=00E5FF&icon_color=A78BFA&text_color=E5E7EB&border_color=00E5FF&border_radius=14&count_private=true" alt="GitHub Stats"/>
+  <img height="190" src="https://github-readme-stats-eight-theta.vercel.app/api?username=hariharan1032005-rgb&show_icons=true&bg_color=0b0f1a&title_color=00E5FF&icon_color=A78BFA&text_color=E5E7EB&border_color=00E5FF&border_radius=14&count_private=true" alt="GitHub Stats"/>
   <img height="190" src="https://streak-stats.demolab.com/?user=hariharan1032005-rgb&theme=dark&background=0b0f1a&ring=00E5FF&fire=A78BFA&currStreakLabel=00E5FF&border=00E5FF&borderRadius=14" alt="Streak"/>
 </div>
 
 <br/>
 
 <div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hariharan1032005-rgb&layout=compact&bg_color=0b0f1a&title_color=A78BFA&text_color=E5E7EB&border_color=A78BFA&border_radius=14&langs_count=6" alt="Top Languages"/>
+  <img height="170" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=hariharan1032005-rgb&layout=compact&bg_color=0b0f1a&title_color=A78BFA&text_color=E5E7EB&border_color=A78BFA&border_radius=14&langs_count=6" alt="Top Languages"/>
 </div>
 
 <br/>
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=hariharan1032005-rgb&bg_color=0b0f1a&color=00E5FF&line=7C3AED&point=FFFFFF&area=true&area_color=7C3AED&hide_border=true&title_color=00E5FF" width="95%" alt="Activity Graph"/>
+  <img src="https://readme-activity-graph.vercel.app/graph?username=hariharan1032005-rgb&bg_color=0b0f1a&color=00E5FF&line=7C3AED&point=FFFFFF&area=true&area_color=7C3AED&hide_border=true&title_color=00E5FF" width="95%" alt="Activity Graph"/>
 </div>
 
 <br/>
