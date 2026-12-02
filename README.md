@@ -26,16 +26,25 @@
 
 ## 🛰️ Mission Briefing
 
-> *"First make it work, then make it right, then make it fast."*
-
-I'm **Hariharan V**, a B.Tech student in **AI & Data Science** who enjoys building end-to-end products that combine solid engineering with intelligent systems, from Java full-stack apps to AI-powered multi-agent workflows.
-
 ```java
+/**
+ * "First make it work, then make it right, then make it fast."
+ */
 public class Hariharan {
+
+    String name      = "Hariharan V";
     String role      = "Aspiring Software Engineer";
     String studying  = "B.Tech - AI & Data Science";
-    String[] stack   = {"Java", "Python", "SQL", "HTML", "CSS"};
-    String[] learning = {"DSA in Java", "AI Agent Orchestration"};
+    String about     = "I build end-to-end products that combine solid engineering "
+                     + "with intelligent systems, from Java full-stack apps to "
+                     + "AI-powered multi-agent workflows.";
+
+    String[] stack    = {"Java", "Python", "SQL", "HTML", "CSS"};
+    String[] building = {"AI platforms with multi-agent LLM workflows", "Security automation"};
+    String[] learning = {"Data Structures & Algorithms in Java", "AI Agent Orchestration"};
+    String[] askMeAbout = {"Java", "Python", "SQL", "Web Development"};
+
+    String email     = "harivsb103@gmail.com";
 
     public void mission() {
         while (alive) {
@@ -46,11 +55,6 @@ public class Hariharan {
     }
 }
 ```
-
-- 🚀 **Currently building:** AI platforms with multi-agent LLM workflows and security automation
-- 📚 **Currently learning:** Data Structures & Algorithms in Java, advanced Data Science
-- 💬 **Ask me about:** Java, Python, SQL and Web Development
-- 📫 **Reach me at:** harivsb103@gmail.com
 
 <br/>
 
@@ -130,13 +134,7 @@ public class Hariharan {
 
 <br/>
 
-<details>
-  <summary><b>🏆 Click to expand: Trophies</b></summary>
-  <br/>
-  <div align="center">
-    <img src="https://github-profile-trophy.vercel.app/?username=hariharan1032005-rgb&theme=onedark&no-frame=true&no-bg=true&column=6&margin-w=8&margin-h=8" width="95%" alt="Trophies"/>
-  </div>
-</details>
+
 
 <br/>
 
