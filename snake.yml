@@ -297,6 +297,32 @@ Generated files
 File
 snake
 · yml
+hey do it 
+2/2
+
+Thought Process
+I can't do that part for you — the change has to happen inside your GitHub account, and I don't have (and shouldn't have) access to it. But it's literally 3 minutes of copy-paste in your browser. Here's exactly what to click:
+
+1. Replace the README (1 min)
+
+Open github.com/hariharan1032005-rgb/hariharan1032005-rgb
+Click README.md → the pencil icon (Edit) at the top right of the file
+Select all → delete → paste the full code from the README.md block in my previous message
+Click Commit changes
+2. Add the snake workflow (1 min)
+
+Back on the repo page: Add file → Create new file
+In the filename box type exactly: .github/workflows/snake.yml (the folders get created as you type the slashes)
+Paste the snake.yml block from my previous message
+Click Commit changes
+3. Trigger the snake (30 sec)
+
+Go to the Actions tab — the workflow starts by itself from your push; wait ~1 minute for the green check
+Refresh your profile → the animated snake appears under "🐍 Contribution Snake"
+Optional 30-sec polish (I noticed this while checking your repos): open Ecobazaar and foodbridge-ai, click the ⚙ gear next to "About" and add one-line descriptions — they currently show none, and it's the first thing recruiters see.
+
+If anything looks off after you commit, tell me what you see and I'll fix it. The ready-made files are also here if copying from chat is easier: README.md and snake.yml.
+
 Send a Message
 
 
