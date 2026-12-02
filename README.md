@@ -24,42 +24,6 @@
 
 ---
 
-## 🛰️ Mission Briefing
-
-```java
-/**
- * "First make it work, then make it right, then make it fast."
- */
-public class Hariharan {
-
-    String name      = "Hariharan V";
-    String role      = "Aspiring Software Engineer";
-    String studying  = "B.Tech - AI & Data Science";
-    String about     = "I build end-to-end products that combine solid engineering "
-                     + "with intelligent systems, from Java full-stack apps to "
-                     + "AI-powered multi-agent workflows.";
-
-    String[] stack    = {"Java", "Python", "SQL", "HTML", "CSS"};
-    String[] building = {"AI platforms with multi-agent LLM workflows", "Security automation"};
-    String[] learning = {"Data Structures & Algorithms in Java", "AI Agent Orchestration"};
-    String[] askMeAbout = {"Java", "Python", "SQL", "Web Development"};
-
-    String email     = "harivsb103@gmail.com";
-
-    public void mission() {
-        while (alive) {
-            learn();
-            build();
-            ship();
-        }
-    }
-}
-```
-
-<br/>
-
----
-
 ## 🧰 Tech Toolkit
 
 <div align="center">
@@ -90,23 +54,17 @@ public class Hariharan {
 
 ---
 
-## 📡 Telemetry (GitHub Stats)
+## 📡 Telemetry
 
 <div align="center">
-  <img height="190" src="https://github-readme-stats-eight-theta.vercel.app/api?username=hariharan1032005-rgb&show_icons=true&bg_color=0b0f1a&title_color=00E5FF&icon_color=A78BFA&text_color=E5E7EB&border_color=00E5FF&border_radius=14&count_private=true" alt="GitHub Stats"/>
-  <img height="190" src="https://streak-stats.demolab.com/?user=hariharan1032005-rgb&theme=dark&background=0b0f1a&ring=00E5FF&fire=A78BFA&currStreakLabel=00E5FF&border=00E5FF&borderRadius=14" alt="Streak"/>
+  <img src="https://streak-stats.demolab.com/?user=hariharan1032005-rgb&theme=dark&background=0b0f1a&ring=00E5FF&fire=A78BFA&currStreakLabel=00E5FF&border=00E5FF&borderRadius=14" alt="GitHub Streak"/>
 </div>
 
 <br/>
 
 <div align="center">
-  <img height="170" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=hariharan1032005-rgb&layout=compact&bg_color=0b0f1a&title_color=A78BFA&text_color=E5E7EB&border_color=A78BFA&border_radius=14&langs_count=6" alt="Top Languages"/>
-</div>
-
-<br/>
-
-<div align="center">
-  <img src="https://readme-activity-graph.vercel.app/graph?username=hariharan1032005-rgb&bg_color=0b0f1a&color=00E5FF&line=7C3AED&point=FFFFFF&area=true&area_color=7C3AED&hide_border=true&title_color=00E5FF" width="95%" alt="Activity Graph"/>
+  <img src="https://img.shields.io/github/followers/hariharan1032005-rgb?label=Followers&style=for-the-badge&color=00E5FF&labelColor=0b0f1a" alt="Followers"/>
+  <img src="https://img.shields.io/github/stars/hariharan1032005-rgb?label=Stars&style=for-the-badge&color=A78BFA&labelColor=0b0f1a" alt="Stars"/>
 </div>
 
 <br/>
@@ -135,16 +93,6 @@ public class Hariharan {
 <br/>
 
 
-
-<br/>
-
----
-
-## 😄 Dev Humor
-
-<div align="center">
-  <img src="https://readme-jokes.vercel.app/api?borderColor=00E5FF&bgColor=0b0f1a&borderRadius=14" alt="Random dev joke"/>
-</div>
 
 <br/>
 
