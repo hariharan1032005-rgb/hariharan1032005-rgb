@@ -16,7 +16,6 @@
   <a href="https://hariharan1032005-rgb.github.io/portfolio/"><img src="https://img.shields.io/badge/Portfolio-0b0f1a?style=for-the-badge&logo=vercel&logoColor=00E5FF&labelColor=0b0f1a&color=00E5FF" alt="Portfolio"/></a>
   <a href="https://linkedin.com/in/hari103"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="mailto:harivsb103@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-  <img src="https://komarev.com/ghpvc/?username=hariharan1032005-rgb&label=Visitors&color=7C3AED&style=for-the-badge&labelColor=0b0f1a" alt="Visitors"/>
   <img src="https://img.shields.io/github/followers/hariharan1032005-rgb?label=Followers&style=for-the-badge&color=00E5FF&labelColor=0b0f1a" alt="Followers"/>
 </div>
 
